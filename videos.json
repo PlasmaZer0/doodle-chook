@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-villains-2",
+   "kind": "video",
+   "title": "How Many Chickens To Beat Each MCU Villain? (Part 2)",
+   "published": "2026-11-29T22:00:00Z",
+   "duration": "4:49",
+   "youtube": "https://www.youtube.com/watch?v=qzO8gXbSOtA",
+   "credits": "how-many-chickens-to-beat-each-mcu-villain-part-2",
+   "thumbnail": "projects/25-chickens-villains-2/thumbnail/thumbnail_final_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-hela-short",
    "kind": "short",
    "title": "How Many Chickens To Beat Hela?",
