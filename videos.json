@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-ultron-short",
+   "kind": "short",
+   "title": "How Many Chickens To Beat Ultron?",
+   "published": "2026-11-30T08:10:38Z",
+   "duration": "0:46",
+   "youtube": "https://www.youtube.com/shorts/QxBpnG0tFE8",
+   "credits": "how-many-chickens-to-beat-each-mcu-villain-part-2",
+   "thumbnail": "projects/26-chickens-ultron-short/thumbnail/thumbnail_final_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-villains-2",
    "kind": "video",
    "title": "How Many Chickens To Beat Each MCU Villain? (Part 2)",
