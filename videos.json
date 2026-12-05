@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-loki-variants",
+   "kind": "video",
+   "title": "How Many Chickens To Beat Each Loki Variant?",
+   "published": "2026-12-05T10:27:53Z",
+   "duration": "4:49",
+   "youtube": "https://www.youtube.com/watch?v=nInsNhQYEIk",
+   "credits": "how-many-chickens-to-beat-each-loki-variant",
+   "thumbnail": "projects/27-chickens-loki-variants/thumbnail/thumbnail_final_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-ultron-short",
    "kind": "short",
    "title": "How Many Chickens To Beat Ultron?",
