@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-avengers-2",
+   "kind": "video",
+   "title": "How Many Chickens To Beat Each Avenger? (Part 2)",
+   "published": "2026-12-10T11:05:52Z",
+   "duration": "5:06",
+   "youtube": "https://www.youtube.com/watch?v=vcdID6NV99M",
+   "credits": "how-many-chickens-to-beat-each-avenger-part-2",
+   "thumbnail": "projects/28-chickens-avengers-2/thumbnail/thumbnail_final_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-loki-variants",
    "kind": "video",
    "title": "How Many Chickens To Beat Each Loki Variant?",
