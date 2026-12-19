@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "doom-in-chickens",
+   "kind": "video",
+   "title": "How Powerful Is Doctor Doom? (Measured in Chickens)",
+   "published": "2026-12-18T02:04:14Z",
+   "duration": "12:19",
+   "youtube": "https://www.youtube.com/watch?v=j7gZqtdW6Ys",
+   "credits": "how-powerful-is-doctor-doom-measured-in-chickens",
+   "thumbnail": "projects/29-doom-in-chickens/thumbnail/thumbnail_final_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-avengers-2",
    "kind": "video",
    "title": "How Many Chickens To Beat Each Avenger? (Part 2)",
