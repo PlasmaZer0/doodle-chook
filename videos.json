@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-justice-league",
+   "kind": "video",
+   "title": "How Many Chickens To Beat The Justice League?",
+   "published": "2026-12-21T13:56:26Z",
+   "duration": "4:45",
+   "youtube": "https://www.youtube.com/watch?v=5s5_6fq0uSI",
+   "credits": "how-many-chickens-to-beat-the-justice-league",
+   "thumbnail": "projects/31-chickens-justice-league/thumbnail/thumbnail_final_v2_full.png",
+   "online": true
+  },
+  {
    "key": "doom-in-chickens",
    "kind": "video",
    "title": "How Powerful Is Doctor Doom? (Measured in Chickens)",
