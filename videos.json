@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-jedi",
+   "kind": "video",
+   "title": "How Many Chickens To Beat Each Jedi?",
+   "published": "2026-12-23T01:28:32Z",
+   "duration": "5:20",
+   "youtube": "https://www.youtube.com/watch?v=YqIn92WRKqg",
+   "credits": "how-many-chickens-to-beat-each-jedi",
+   "thumbnail": "projects/32-chickens-jedi/thumbnail/thumbnail_final_v3_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-justice-league",
    "kind": "video",
    "title": "How Many Chickens To Beat The Justice League?",
