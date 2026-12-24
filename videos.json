@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-stop-christmas",
+   "kind": "video",
+   "title": "How Many Chickens To Stop Christmas?",
+   "published": "2026-12-24T13:00:00Z",
+   "duration": "2:32",
+   "youtube": "https://www.youtube.com/watch?v=SrWilqYoRlY",
+   "credits": "how-many-chickens-would-it-take-to-stop-christmas",
+   "thumbnail": "projects/34-chickens-stop-christmas/thumbnail/thumbnail_final_v2_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-jedi",
    "kind": "video",
    "title": "How Many Chickens To Beat Each Jedi?",
