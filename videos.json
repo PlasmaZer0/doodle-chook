@@ -9,6 +9,17 @@
  },
  "videos": [
   {
+   "key": "chickens-deadpool-variants",
+   "kind": "video",
+   "title": "How Many Chickens To Beat Each Deadpool Variant?",
+   "published": "2026-12-31T09:40:25Z",
+   "duration": "8:03",
+   "youtube": "https://www.youtube.com/watch?v=5i6QgDaHTvk",
+   "credits": "how-many-chickens-to-beat-each-deadpool-variant",
+   "thumbnail": "projects/36-chickens-deadpool-variants/thumbnail/thumbnail_final_v3_full.png",
+   "online": true
+  },
+  {
    "key": "chickens-stop-christmas",
    "kind": "video",
    "title": "How Many Chickens To Stop Christmas?",
