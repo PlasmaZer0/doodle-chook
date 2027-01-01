@@ -52,8 +52,7 @@
     notice.innerHTML =
       '<p>Can we use Google Analytics cookies to count visits and see how the site is used? You can change your ' +
       'answer any time with “Cookies” at the bottom of the page. ' +
-      '<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">' +
-      'How Google uses this data</a></p>' +
+      '<a href="/privacy/">Privacy policy</a></p>' +
       '<div><button type="button" data-answer="yes">Accept</button>' +
       '<button type="button" data-answer="no">Decline</button></div>';
     notice.addEventListener("click", function (e) {
@@ -95,8 +94,10 @@
     ".cookie-notice div { display: flex; gap: .6rem; }" +
     ".cookie-notice button { font: inherit; font-weight: 650; padding: .5rem 1.2rem; border: 0; border-radius: 999px;" +
     " background: var(--ink); color: var(--page); cursor: pointer; }" +
-    ".cookie-again { font: inherit; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }" +
-    ".cookie-notice a, .cookie-again { color: inherit; text-decoration: underline;" +
+    ".cookie-again { font: inherit; padding: 0; border: 0; background: none; cursor: pointer; }" +
+    ".cookie-notice a { color: inherit; white-space: nowrap; }" +
+    ".cookie-again { color: var(--link, inherit); }" + // as each page's own links
+    ".cookie-notice a, .cookie-again { text-decoration: underline;" +
     " text-decoration-color: var(--accent); text-underline-offset: .18em; }" +
     ".cookie-notice:focus-visible, .cookie-notice :focus-visible, .cookie-again:focus-visible {" +
     " outline: 2px solid var(--accent); outline-offset: 2px; }";
