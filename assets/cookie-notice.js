@@ -50,9 +50,7 @@
     notice.tabIndex = -1;
     notice.setAttribute("aria-label", "Cookies");
     notice.innerHTML =
-      '<p>Can we use Google Analytics cookies to count visits and see how the site is used? You can change your ' +
-      'answer any time with “Cookies” at the bottom of the page. ' +
-      '<a href="/privacy/">Privacy policy</a></p>' +
+      '<p>This site uses cookies. <a href="/privacy/">Privacy policy</a></p>' +
       '<div><button type="button" data-answer="yes">Accept</button>' +
       '<button type="button" data-answer="no">Decline</button></div>';
     notice.addEventListener("click", function (e) {
@@ -85,9 +83,12 @@
 
   var style = document.createElement("style");
   style.textContent =
-    "html:has(.cookie-notice) { scroll-padding-bottom: 12rem; }" +
-    ".cookie-notice { position: sticky; bottom: 1rem; z-index: 10; box-sizing: border-box; width: calc(100% - 2rem);" +
-    " max-width: 44rem; margin: 1rem auto; padding: 1rem 1.25rem; display: flex; flex-wrap: wrap;" +
+    // a link reached with the Tab key stops clear of the notice. The room goes on the link, never on the page as
+    // scroll-padding: that makes selecting text near the bottom of the window scroll the page.
+    "html:has(.cookie-notice) :focus-visible:not(.cookie-notice, .cookie-notice *) { scroll-margin-bottom: 12rem; }" +
+    // 1.5rem up, because Chrome scrolls the page while a selection is dragged within 20 px of the window's edge
+    ".cookie-notice { position: sticky; bottom: 1.5rem; z-index: 10; box-sizing: border-box; width: calc(100% - 2rem);" +
+    " max-width: 44rem; margin: 1rem auto 1.5rem; padding: 1rem 1.25rem; display: flex; flex-wrap: wrap;" +
     " align-items: center; gap: .75rem 1.25rem; border: 2px solid var(--ink); border-radius: 1rem;" +
     " background: var(--page); color: var(--ink); font: .95rem/1.5 var(--text); }" +
     ".cookie-notice p { flex: 1 1 20rem; margin: 0; }" +
